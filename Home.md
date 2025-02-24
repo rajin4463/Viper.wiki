@@ -88,7 +88,7 @@ sudo touch /var/ossec/logs/viper.log
 ```
 
 ## 💡 Example Summarised & Enriched Slack Alert 
-![alt text](README_Data/image.png)
+<img width="1224" alt="image" src="https://github.com/user-attachments/assets/3ae1cdc1-61d9-4c07-ae6a-ce3299a4df6e" />
 
 ## 📝 In the Works
 - Integration with AubseIPDB [[6](https://www.abuseipdb.com/)]
