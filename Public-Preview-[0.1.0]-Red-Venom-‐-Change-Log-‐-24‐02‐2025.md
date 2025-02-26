@@ -1,9 +1,12 @@
+
+![DALL·E 2025-02-26 15 18 29 - A sleek, simplified dark-themed cybersecurity banner featuring a futuristic viper emblem with a red, black, and white color scheme  The design should ](https://github.com/user-attachments/assets/068cbb90-b245-49ab-b2f9-5eca397422a5)
+
 # Changelog
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-All notable changes to **VIPER 0.1.0V [Preview]** will be documented in this file.
+All notable changes to **VIPER 0.1.0V [Public Preview] code named Red Venom** will be documented in this file.
 
 **WARNING:** Public Preview code **is not** production ready use at your own risk. Public Preview is only ment for testing purposes.
 
